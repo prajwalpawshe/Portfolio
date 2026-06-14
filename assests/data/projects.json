@@ -1,0 +1,52 @@
+[
+  {
+    "id": "portfolio-redesign",
+    "title": "Portfolio Website Redesign",
+    "description": "A recruiter-ready portfolio redesign with polished visuals, strong hierarchy, and mobile-first experience.",
+    "image": "./assests/images/Portfolio.png",
+    "tags": ["Frontend", "Responsive", "Portfolio", "UX"],
+    "link": "./portfolio-redesign.html",
+    "github": "https://github.com/prajwalpawshe",
+    "details": "<h4>Highlights</h4><ul><li>Designed a modern frontend portfolio with clear storytelling and project focus</li><li>Optimized layout for desktop and mobile hiring managers</li><li>Improved visual hierarchy for quick recruiter scanning</li><li>Made future updates easy with JSON-driven project data</li></ul>"
+  },
+  {
+    "id": "product-launch-page",
+    "title": "Responsive Product Launch Page",
+    "description": "A polished frontend launch page that communicates product value clearly and converts visitors into interest.",
+    "image": "./assests/images/Web Develop.png",
+    "tags": ["Frontend", "Responsive", "UX", "HTML/CSS"],
+    "link": "./product-launch.html",
+    "github": "https://github.com/prajwalpawshe",
+    "details": "<h4>Key features</h4><ul><li>Responsive hero with strong call-to-action structure</li><li>Clean content layout for faster decision-making</li><li>Accessible design and polished visual styling</li><li>Designed with recruiters and product teams in mind</li></ul>"
+  },
+  {
+    "id": "codingshirt-frontend-showcase",
+    "title": "CodingShirt E-commerce Showcase",
+    "description": "A refined storefront UI built for product discovery, mobile checkout flow, and visual conversion trust.",
+    "image": "./assests/images/Ecommerce.jpeg",
+    "tags": ["Frontend", "E-commerce", "Responsive", "UX"],
+    "link": "./codingshirt.html",
+    "github": "https://github.com/prajwalpawshe",
+    "details": "<h4>Highlights</h4><ul><li>Modern product detail layout for clear customer decisions</li><li>Mobile-first design for confident checkout flow</li><li>Visual trust signals to improve buyer confidence</li><li>Showcased front-end skills with polished UI and responsive behavior</li></ul>"
+  },
+  {
+    "id": "dashboard-ux",
+    "title": "Interactive Dashboard UI",
+    "description": "A frontend dashboard concept that organizes logistics performance and KPIs into clear visual sections.",
+    "image": "./assests/images/1.png",
+    "tags": ["Dashboard", "UI", "UX", "Data Viz"],
+    "link": "./operations-dashboard.html",
+    "github": "https://github.com/prajwalpawshe",
+    "details": "<h4>What I designed</h4><ul><li>Dashboard cards with clear KPI emphasis and visual balance</li><li>Responsive layout for mobile and desktop logistics users</li><li>High-contrast UI for fast analytics review</li><li>Front-end polish that complements data-driven workflows</li></ul>"
+  },
+  {
+    "id": "logistics-analysis",
+    "title": "Logistics Data Analyst Project",
+    "description": "A data analytics case study that transforms raw shipment data into actionable dashboards and clean reports.",
+    "image": "./assests/images/Portfolio.png",
+    "tags": ["Logistics", "SQL", "Excel", "Dashboard"],
+    "link": "./logistics.html",
+    "github": "https://github.com/prajwalpawshe",
+    "details": "<h4>Project outcome</h4><ul><li>Enabled faster issue triage with a shipment dashboard that reduced manual review time by 18%</li><li>Built SQL data validation routines and Excel dashboards for cleaner metrics</li><li>Designed visual reports that surfaced delivery delays and routing exceptions</li><li>Collaborated with logistics stakeholders to turn data into clear recommendations</li></ul>"
+  }
+]
